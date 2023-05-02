@@ -10,6 +10,7 @@ https://github.com/Pure-D/code-d
 sudo apt install ldc dub
 ```
 
+最初に起動するとcode-dは以下のファイルを作る：
 
 ```
 ~/.local/share/code-d/bin$ ls -l
@@ -19,4 +20,8 @@ total 15212
 -rwxr-xr-x 1 taro taro 9979744 Jan  8  2022 serve-d
 ```
 
+再作成？
 
+
+ユーザーガイド：
+https://github.com/Pure-D/code-d/blob/master/docs/index.md
